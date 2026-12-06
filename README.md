@@ -108,15 +108,6 @@ The repository is organised in syllabus order. Each unit contains relevant study
 
 Refer to `SYLLABUS.md` for the complete course syllabus, practical descriptions, and references.
 
-## Attribution
-
-The initial study materials and practical documentation in this repository are adapted and reused with permission from:
-
-- Original repository: https://github.com/snehasuman019/DEVOPS---INT-333
-- Original maintainer: snehasuman019
-
-The original source is acknowledged here. Subsequent modifications and additions should be documented accurately.
-
 ---
 
 **Course:** INT333 – DevOps Advanced Configuration Management
